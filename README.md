@@ -12,4 +12,9 @@ If you want to join us, interactively, for the labs, you'll need a computer and 
 
 * A code editor.  Many people use [Visual Studio Code](https://code.visualstudio.com/download), Neil will be using [neovim](https://neovim.io/).
 * [Docker](https://docs.docker.com/engine/install/) and [docker-compose](https://docs.docker.com/compose/install/) or alternatives such as Podman.
-* A container image vulnerability scanner -- either [Trivy](https://trivy.dev/docs/latest/getting-started/installation/) or [Grype])(https://github.com/anchore/grype) are recommended.
+* A container image vulnerability scanner -- either [Trivy](https://trivy.dev/docs/latest/getting-started/installation/) or [Grype](https://github.com/anchore/grype) are recommended.
+* git
+
+To get started, `git clone https://github.com/minimusio/communitylabs.git` to pull down a local copy of this repo.
+
+
